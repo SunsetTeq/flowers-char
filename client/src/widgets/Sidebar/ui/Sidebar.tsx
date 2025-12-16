@@ -1,7 +1,8 @@
+import { Box } from '@mui/material';
 import { NavLink } from 'react-router-dom';
-import { useGetUserQuery } from '@api/userApi';
+import { wrapper } from './styles';
 
-import styles from './styles.module.scss';
+import Logo from './icons/logo.svg?react';
 
 const PAGES = [
   { url: '/realeases', label: 'Релизы' },
@@ -9,19 +10,14 @@ const PAGES = [
 ];
 
 export const Sidebar = () => {
-  const { data: user } = useGetUserQuery();
-
-  console.log(user);
-
   return (
-    <div className={styles.wrapper}>
-      <nav className={styles.list}>
-        {PAGES.map((page) => (
-          <NavLink key={page.url} to={page.url}>
-            {page.label}
-          </NavLink>
-        ))}
-      </nav>
-    </div>
+    <Box sx={wrapper}>
+      <Logo width={48} height={48} />
+      {PAGES.map((page) => (
+        <Box key={page.url} sx={{ mb: 2 }}>
+          <NavLink to={page.url}>{page.label}</NavLink>
+        </Box>
+      ))}
+    </Box>
   );
 };
