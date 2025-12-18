@@ -35,6 +35,7 @@
       "@constants/*": ["shared/config/constants/*"],
       "@hooks/*": ["shared/lib/hooks/*"],
       "@slices/*": ["shared/model/slices/*"],
+      "@utils/*": ["shared/lib/utils/*"],
       // слово "types" зарезервировано :(
       "@type/*": ["shared/model/types/*"],
       "@ui/*": ["shared/ui/*"]

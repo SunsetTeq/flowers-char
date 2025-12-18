@@ -17,6 +17,7 @@ export default defineConfig({
       '@constants': '/src/shared/config/constants',
       '@hooks': '/src/shared/lib/hooks',
       '@slices': '/src/shared/model/slices',
+      '@utils': '/src/shared/lib/utils',
       '@type': '/src/shared/model/types',
       '@ui': '/src/shared/ui',
     },

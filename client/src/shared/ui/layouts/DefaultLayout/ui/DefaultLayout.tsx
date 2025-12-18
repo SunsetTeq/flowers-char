@@ -2,20 +2,21 @@ import { Outlet } from 'react-router-dom';
 import { Sidebar } from '@widgets/Sidebar';
 import { Navigation } from '@widgets/Navigation';
 
-import styles from './styles.module.scss';
+import { Box } from '@mui/material';
+import { container, pageContent, wrapper } from './styles';
 
 export const DefaultLayout = () => {
   return (
-    <main className={styles.main}>
-      <div className={styles.wrapper}>
+    <Box component="main">
+      <Box sx={wrapper}>
         <Sidebar />
-        <div className={styles.container}>
+        <Box sx={container}>
           <Navigation />
-          <div className={styles.page_content}>
+          <Box sx={pageContent}>
             <Outlet />
-          </div>
-        </div>
-      </div>
-    </main>
+          </Box>
+        </Box>
+      </Box>
+    </Box>
   );
 };
